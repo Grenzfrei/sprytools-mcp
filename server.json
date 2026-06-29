@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sprytools/sprytools",
+  "title": "SpryTools API MCP Server",
+  "description": "Utility tools for AI agents: hashing, text stats, validation, DNS, currency, GEO audits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sprytools.com",
+  "repository": {
+    "url": "https://github.com/Grenzfrei/sprytools-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sprytools.com/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "SpryTools API key (also accepted as Authorization: Bearer). Free signup: POST https://api.sprytools.com/v1/signup {\"email\"}",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

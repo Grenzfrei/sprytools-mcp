@@ -3,7 +3,7 @@
   "name": "com.sprytools/sprytools",
   "title": "SpryTools API MCP Server",
   "description": "Utility tools for AI agents: hashing, text stats, validation, DNS, currency, GEO audits.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://sprytools.com",
   "repository": {
     "url": "https://github.com/Grenzfrei/sprytools-mcp",
